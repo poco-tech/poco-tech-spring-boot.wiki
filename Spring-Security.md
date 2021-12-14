@@ -1,2 +1,1 @@
-[ログインページを表示しよう（Spring Security の依存関係を追加）](7fe822f021214700255f089d92f06f104cf4f3dd)
-- 7fe822f021214700255f089d92f06f104cf4f3dd
+- [ログインページを表示しよう（Spring Security の依存関係を追加）](https://github.com/poco-tech/poco-tech-spring-boot/commit/7fe822f021214700255f089d92f06f104cf4f3dd)
